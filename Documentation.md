@@ -82,3 +82,14 @@ $sim->setMsisdn('882360000000004');
 $sim->setName('new name')->setTag('tag')->setDailyLimit(100);
 $client->sim()->update($sim);
 ```
+
+## SMS
+
+### Send SMS _(3.16)_
+Send a SMS to a specified SIM. Message can be up to 160 characters.
+
+```php
+$sim = new \ThingsMobilePHP\Models\Sim();
+$sim->setMsisdn('882360000000004');
+$client->sms()->send($sim, 'message to send here');
+```
