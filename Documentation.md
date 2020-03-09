@@ -1,5 +1,17 @@
 In order to use this library, you will need a ThingsMobile API token. This requires an account to use with the production API (and can be generated [here](https://www.thingsmobile.com/portal?step=api)), however there are credentials for the staging API provided - these are included in the examples folder of this library, and are used for any example code in the wiki.
 
+## Navigation
+* [Authentication](#authentication)
+* [SIM](#sim)
+  * [Activate](#activate-sim-31)
+  * [Block](#block-sim-32)
+  * [Unblock](#unblock-sim-33)
+  * [Status](#sim-status-34)
+  * [List](#list-sims-35)
+  * [Update](#update-sim-38-39-310-311)
+* [SMS](#sms)
+  * [Send](#send-sms-316)
+
 ***
 ## Authentication
 
